@@ -1,0 +1,55 @@
+{
+    "best_model": "Linear Regression",
+    "best_model_metrics": {
+        "MAE": 3.821565956697077,
+        "MSE": 22.60434864267273,
+        "RMSE": 4.754403079532985,
+        "R2": 0.7806387685268192
+    },
+    "all_models": [
+        {
+            "Model": "Linear Regression",
+            "MAE": 3.821566,
+            "MSE": 22.604349,
+            "RMSE": 4.754403,
+            "R2": 0.780639
+        },
+        {
+            "Model": "Decision Tree",
+            "MAE": 5.668986,
+            "MSE": 49.461764,
+            "RMSE": 7.032906,
+            "R2": 0.520004
+        },
+        {
+            "Model": "Random Forest",
+            "MAE": 4.397367,
+            "MSE": 29.895615,
+            "RMSE": 5.467688,
+            "R2": 0.709882
+        },
+        {
+            "Model": "Gradient Boosting",
+            "MAE": 3.946454,
+            "MSE": 24.493301,
+            "RMSE": 4.949071,
+            "R2": 0.762308
+        }
+    ],
+    "feature_columns": [
+        "age",
+        "study_hours",
+        "attendance",
+        "previous_score",
+        "assignments_completed",
+        "sleep_hours",
+        "class_participation",
+        "gender",
+        "extracurricular",
+        "internet_access",
+        "parental_support",
+        "tutoring"
+    ],
+    "train_size": 1200,
+    "test_size": 300
+}
